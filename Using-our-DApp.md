@@ -6,7 +6,8 @@
 
 ## Getting started
 
-- `git clone git@github.com:computablelabs/dapp-universities.git`
+- `git clone https://github.com/computablelabs/dapp-universities.git`
+- `git checkout tags/v1`
 
 - `npm install`
 
