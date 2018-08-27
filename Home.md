@@ -1,1 +1,1 @@
-Welcome to the cinco-de-crypto-on-chain wiki!
+Welcome to the DApp-Universities wiki!
