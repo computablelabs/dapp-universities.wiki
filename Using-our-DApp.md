@@ -1,10 +1,6 @@
-## Universities DApp
-
-A decentralized application built for tutorial purposes.
-
 ## Requirements
 
-- node-js: https://nodejs.org/en/download/package-manager/
+- node-js >= 5.10.0: https://nodejs.org/en/download/package-manager/
 - Ganache CLI: https://nethereum.readthedocs.io/en/latest/ethereum-and-clients/ganache-cli/
 
 
