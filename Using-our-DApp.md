@@ -1,4 +1,4 @@
-# Universities DApp
+## Universities DApp
 
 A decentralized application built for tutorial purposes.
 
