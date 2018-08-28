@@ -69,6 +69,25 @@ At this point, you should see the UI for the DApp in the browser window:
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.2.png" width="513" height="207" style="margin:3px; border:1px solid black" />
 
-Enter your university name. You should now see it listed!!!
+Enter a name for a new university to add to the TCR.
+In the example, shown the `Miskatonic U` name is added.
 
-Check back on the Ganache terminal:
+Now check back on the terminal window for Ganache, and you should see several transactions scrolling in the log:
+```
+eth_accounts
+eth_sendTransaction
+
+  Transaction: 0xe45d1bc2a88e1db751557bd1107e767f08efc50b6c24944baacf8df76caa3357
+  Contract created: 0xee7550bf8a4e3eb9589d0d52c9d106ac1e9de123
+  Gas usage: 1209672
+  Block Number: 1
+  Block Time: Mon Aug 27 2018 17:27:58 GMT-0700 (PDT)
+
+eth_getTransactionReceipt
+eth_getCode
+```
+Then in the browser window, the updated list should now have your new university name added:
+
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.2.png" width="469" height="277" style="margin:3px; border:1px solid black" />
+
+Congratulations, you've just successfully run the DApp for *Creating a University Database*!
