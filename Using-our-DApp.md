@@ -1,4 +1,6 @@
-The following tutorial walks you through all of the command lines needed to install and run the DApp tutorial *Creating a University Database*. These instructions work on Ubuntu; other operating systems may require adjustments for handling the dependencies.
+The following tutorial walks you through command lines needed to install and run the DApp tutorial *Creating a University Database*. 
+
+Note that these examples are based on using [Ubuntu](https://www.ubuntu.com/); other operating systems may require adjustments for installing the dependencies.
 
 ## Installing dependencies
 
@@ -11,7 +13,7 @@ npm install -g ganache-cli
 
 ## Get the code
 
-Now get the code from this repo on [GitHub](https://github.com/computablelabs/dapp-universities):
+Now get the code from this repo on [GitHub](https://github.com/computablelabs/dapp-universities), where this tutorial is built on version `v1`:
 
 ```
 git clone https://github.com/computablelabs/dapp-universities.git
@@ -20,11 +22,14 @@ git checkout tags/v1
 npm install
 ```
 
-In a new terminal tab, do:
+In another terminal window, run Ganache:
+```
+ganache-cli
+```
 
-- `ganache-cli`
+That should display a TCP port on which Ganache blockchain listener will be listening:
 
-- Copy address displayed on "Listening on"
+![ganache-cli port](https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.0.png)
 
 In your dapp-university dir
 
