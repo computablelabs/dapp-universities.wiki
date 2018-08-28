@@ -67,7 +67,7 @@ If you're also running in on a cloud server, be sure to open the needed TCP port
 
 At this point, you should see the UI for the DApp in the browser window:
 
-<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.2.png" width="513" height="207" style="border:1px solid black" />
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.2.png" width="513" height="207" style="margin:3px; border:1px solid black" />
 
 Enter your university name. You should now see it listed!!!
 
