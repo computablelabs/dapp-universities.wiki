@@ -34,7 +34,7 @@ That should display a TCP port on which Ganache emulator will be listening:
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.0.png" width="332" height="221" />
 
-Note the port given in the `Listening on ...` output -- which in this example was TCP port `8545`.
+Note the port in the `Listening on ...` output -- which in this example is TCP port `8545`.
 
 ## Run the DApp
 
@@ -43,8 +43,8 @@ Back in the other terminal with the DApp repo, copy the `.env` template:
 cp .env.example .env
 ```
 
-Then edit the `.env` file to paste in the Ganache address and port.
-In this example, the environment setting needed to run a websocket to localhost on port `8545` is:
+Then edit the `.env` file to paste in the address and port for Ganache.
+In this example, the environment setting needed to run a websocket to `localhost` on port `8545` is:
 ```
 GANACHE_URL=ws://127.0.0.1:8545
 ```
@@ -60,6 +60,14 @@ That should output a URL, which for this example is:
 Load that URL in a browser window.
 
 ## Use the DApp
+
+We're running this example an Ubuntu server on (Google Cloud Platform](https://cloud.google.com/), so its URL is `http://35.197.28.157:3000` -- in other words, it has a public IP address, not the `localhost` address.
+If you are running locally, use the `127.0.0.1` address instead.
+If you're also running in on a cloud server, be sure to open the needed TCP port in your firewall rules -- in this case, opening port `tcp:3000` in the GCP firewall rules.
+
+At this point, you should see the UI for the DApp in the browser window:
+
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.2.png" width="513" height="207" />
 
 Enter your university name. You should now see it listed!!!
 
