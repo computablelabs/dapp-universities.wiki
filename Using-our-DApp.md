@@ -2,9 +2,9 @@ The following tutorial walks you through all of the command lines needed to inst
 
 ## Installing dependencies
 
-First make sure to install `node-js` version `5.10.0` or later. See [download instructions](ttps://nodejs.org/en/download/package-manager/).
+First make sure to install `node-js` version `5.10.0` or later. See [download instructions](https://nodejs.org/en/download/package-manager/).
 
-Then install `ganache-cli` version `6.1.0` or later. See [download instructions](https://nethereum.readthedocs.io/en/latest/ethereum-and-clients/ganache-cli/). In general, the installation via `npm` is:
+Then install `ganache-cli` version `6.1.0` or later. See [download instructions](https://nethereum.readthedocs.io/en/latest/ethereum-and-clients/ganache-cli/). In general, installation via `npm` is:
 ```
 npm install -g ganache-cli
 ```
