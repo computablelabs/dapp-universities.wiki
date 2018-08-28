@@ -88,6 +88,6 @@ eth_getCode
 ```
 Then in the browser window, the updated list should now have your new university name added:
 
-<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.2.png" width="469" height="277" style="margin:3px; border:1px solid black" />
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.3.png" width="469" height="277" style="margin:3px; border:1px solid black" />
 
 Congratulations, you've just successfully run the DApp for *Creating a University Database*!
