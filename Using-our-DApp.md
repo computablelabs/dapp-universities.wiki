@@ -1,7 +1,13 @@
-## Requirements
+The following tutorial walks you through all of the command lines needed to install and run the DApp tutorial *Creating a University Database*. These instructions work on Ubuntu; other operating systems may require adjustments for handling the dependencies.
 
-- node-js >= 5.10.0: https://nodejs.org/en/download/package-manager/
-- Ganache CLI: https://nethereum.readthedocs.io/en/latest/ethereum-and-clients/ganache-cli/
+## Dependencies
+
+First make sure to have `node-js` installed at version `5.10.0` or later. See [download instructions](ttps://nodejs.org/en/download/package-manager/).
+
+Then install the `ganache-cli`, see [download instructions](https://nethereum.readthedocs.io/en/latest/ethereum-and-clients/ganache-cli/). In general, the installation via `npm` is:
+```
+npm install -g ganache-cli
+```
 
 
 ## Getting started
