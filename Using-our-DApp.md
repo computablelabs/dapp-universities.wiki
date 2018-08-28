@@ -61,13 +61,13 @@ Load that URL in a browser window.
 
 ## Use the DApp
 
-We're running this example an Ubuntu server on (Google Cloud Platform](https://cloud.google.com/), so its URL is `http://35.197.28.157:3000` -- in other words, it has a public IP address, not the `localhost` address.
+We're running this example an Ubuntu server on [Google Cloud Platform](https://cloud.google.com/), so its URL is `http://35.197.28.157:3000` -- in other words, it has a public IP address, not the `localhost` address.
 If you are running locally, use the `127.0.0.1` address instead.
 If you're also running in on a cloud server, be sure to open the needed TCP port in your firewall rules -- in this case, opening port `tcp:3000` in the GCP firewall rules.
 
 At this point, you should see the UI for the DApp in the browser window:
 
-<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.2.png" width="513" height="207" />
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.2.png" width="513" height="207" style="border:1px solid black" />
 
 Enter your university name. You should now see it listed!!!
 
