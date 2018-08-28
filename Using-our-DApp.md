@@ -29,7 +29,7 @@ ganache-cli
 
 That should display a TCP port on which Ganache blockchain listener will be listening:
 
-![ganache-cli port](https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.0.png | width=664)
+![ganache-cli port](https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.0.png|width=664)
 
 In your dapp-university dir
 
