@@ -6,10 +6,12 @@
 
 ## Getting started
 
-- `git clone https://github.com/computablelabs/dapp-universities.git`
-- `git checkout tags/v1`
-
-- `npm install`
+```
+git clone https://github.com/computablelabs/dapp-universities.git
+cd dapp-universities
+git checkout tags/v1
+npm install
+```
 
 In a new terminal tab, do:
 
