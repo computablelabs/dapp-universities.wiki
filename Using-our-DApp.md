@@ -1,16 +1,17 @@
 The following tutorial walks you through all of the command lines needed to install and run the DApp tutorial *Creating a University Database*. These instructions work on Ubuntu; other operating systems may require adjustments for handling the dependencies.
 
-## Dependencies
+## Installing dependencies
 
 First make sure to have `node-js` installed at version `5.10.0` or later. See [download instructions](ttps://nodejs.org/en/download/package-manager/).
 
-Then install the `ganache-cli`, see [download instructions](https://nethereum.readthedocs.io/en/latest/ethereum-and-clients/ganache-cli/). In general, the installation via `npm` is:
+Then install `ganache-cli`, see [download instructions](https://nethereum.readthedocs.io/en/latest/ethereum-and-clients/ganache-cli/). In general, the installation via `npm` is:
 ```
 npm install -g ganache-cli
 ```
 
+## Get the code
 
-## Getting started
+Now get the code from this repo on [GitHub](https://github.com/computablelabs/dapp-universities):
 
 ```
 git clone https://github.com/computablelabs/dapp-universities.git
@@ -34,3 +35,5 @@ In your dapp-university dir
 Copy the localhost address into browser
 
 Enter your university name. You should now see it listed!!!
+
+Check back on the Ganache terminal:
