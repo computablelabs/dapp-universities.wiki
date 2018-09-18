@@ -99,19 +99,19 @@ eth_getCode
 
 Go back to the `Home` page. As a student, you would like to see all the universities listed. Perhaps you'd also like to see which are the top 5. You will see all the universities listed when you click `Student`: 
 
-<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.11.png" width="600" height="277" style="margin:3px; border:1px solid black" />
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.11.png" width="750" height="277" style="margin:3px; border:1px solid black" />
 
 Note how the university added in the step above is in the listing! For this to be true, you have to wait 30 seconds and the listing needs to be unchallenged (see section below)  
 
 You can toggle the `top 5` button to obtain a sorted list. 
 
-<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.12.png" width="600" height="277" style="margin:3px; border:1px solid black" />
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.12.png" width="750" height="277" style="margin:3px; border:1px solid black" />
 
 ### Reviewer (View/Challenge Applications) 
 
 Go back to the home page. You would like to challenge a newly created university. Re-do the steps under University Founder, and now submit `UFRJ` as the university and `990` as the rank. Navigate back to `Home`, then to the `Reviewer` page. You should see that listing with a `Challenge` button, if you reached that page within the 30s challenge limit.  
 
-<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.8.png" width="600" height="277" style="margin:3px; border:1px solid black" />
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.8.png" width="750" height="277" style="margin:3px; border:1px solid black" />
 
 That candidate will not be in the whitelist.
 
