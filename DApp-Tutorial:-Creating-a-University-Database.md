@@ -115,6 +115,13 @@ Go back to the home page. You would like to challenge a newly created university
 
 That candidate will not be in the whitelist.
 
+### Under the Hood
+
+You can see the TCR events such as submitting a listing candidate, voting, and removing a listing candidate by accessing our logs. Open your browser's Developer Tools and you will see: 
+
+<img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.9.png" width="513" height="207" style="margin:3px; border:1px solid black" />
+
+
 Congratulations, you've just successfully run the DApp for *Creating a University Database*!
 
 
