@@ -2,7 +2,7 @@ The following tutorial walks you through command lines needed to install and run
 
 Note that these examples are based on using [Ubuntu](https://www.ubuntu.com/); other operating systems may require adjustments for installing the dependencies.
 
-## Installing dependencies
+# Installing dependencies
 
 First make sure to install `node-js` version `5.10.0` or later. See [download instructions](https://nodejs.org/en/download/package-manager/).
 
@@ -12,7 +12,7 @@ In general, installation via `npm` is:
 npm install -g ganache-cli
 ```
 
-## Install the DApp code
+# Install the DApp code
 
 Now get the code from this repo on [GitHub](https://github.com/computablelabs/dapp-universities), where this tutorial is built on version `v1`:
 
@@ -23,7 +23,7 @@ git checkout tags/v1
 npm install
 ```
 
-## Run the Ganache emulator
+# Run the Ganache emulator
 
 In another terminal window, run the CLI for the Ganache blockchain emulator:
 ```
@@ -36,7 +36,7 @@ That should display a TCP port on which Ganache emulator will be listening:
 
 Note the port in the `Listening on ...` output -- which in this example is TCP port `8545`.
 
-## Run the DApp
+# Run the DApp
 
 Back in the other terminal with the DApp repo, copy the `.env` template:
 ```
@@ -59,7 +59,7 @@ That should output a URL, which for this example is:
 
 Load that URL in a browser window.
 
-## Use the DApp
+# Use the DApp
 
 We're running this example an Ubuntu server on [Google Cloud Platform](https://cloud.google.com/), so its URL is `http://35.197.28.157:3000` -- in other words, it has a public IP address, not the `localhost` address.
 If you are running locally, use the `127.0.0.1` address instead.
@@ -69,9 +69,9 @@ At this point, you should see the UI for the DApp in the browser window:
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.4.png" width="513" height="207" style="margin:3px; border:1px solid black" />
 
-Select one of the three options. Let's say you select:
+Select one of the three options. To start, let's select:
 
-### University Founder (Apply) 
+## University Founder (Apply) 
 
 You will see the following: 
 
@@ -95,7 +95,7 @@ eth_getTransactionReceipt
 eth_getCode
 ```
 
-### Student (View Listings) 
+## Student (View Listings) 
 
 Go back to the `Home` page. As a student, you would like to see all the universities listed. Perhaps you'd also like to see which are the top 5. You will see all the universities listed when you click `Student`: 
 
@@ -107,7 +107,7 @@ You can toggle the `top 5` button to obtain a sorted list.
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.12.png" width="750" height="277" style="margin:3px; border:1px solid black" />
 
-### Reviewer (View/Challenge Applications) 
+## Reviewer (View/Challenge Applications) 
 
 Go back to the home page. You would like to challenge a newly created university. Re-do the steps under University Founder, and now submit `UFRJ` as the university and `990` as the rank. Navigate back to `Home`, then to the `Reviewer` page. You should see that listing with a `Challenge` button, if you reached that page within the 30s challenge limit.  
 
@@ -115,7 +115,7 @@ Go back to the home page. You would like to challenge a newly created university
 
 That candidate will not be in the whitelist.
 
-### Under the Hood
+## Under the Hood
 
 You can see the TCR events such as submitting a listing candidate, voting, and removing a listing candidate by accessing our logs. Open your browser's Developer Tools and you will see: 
 
