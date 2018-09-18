@@ -101,7 +101,7 @@ Go back to the `Home Page`. As a student, you would like to see all the universi
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.11.png" width="600" height="277" style="margin:3px; border:1px solid black" />
 
-Note how the university added in the step above is in the listing! For this to be true, you have to wait 30 seconds and the listing needs to be unchallenged (see section below)  
+Note how the university added in the step above is in the listing! For this to be true, you have to wait 10 seconds and the listing needs to be unchallenged (see section below)  
 
 You can toggle the `top 5` button to obtain a sorted list. 
 
@@ -109,7 +109,7 @@ You can toggle the `top 5` button to obtain a sorted list.
 
 ## Reviewer (View/Challenge Applications) 
 
-Go back to the home page. You would like to challenge a newly created university. Re-do the steps under University Founder, and now submit `UFRJ` as the university and `990` as the rank. Navigate back to the `Home Page`, then to the `Reviewer` page. You should see that listing with a `Challenge` button if you reached that page within the 30s challenge limit.  
+Go back to the home page. You would like to challenge a newly created university. Re-do the steps under University Founder, and now submit `UFRJ` as the university and `990` as the rank. Navigate back to the `Home Page`, then to the `Reviewer` page. You should see that listing with a `Challenge` button if you reached that page within the 10 seconds challenge limit.  
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.8.png" width="513" height="277" style="margin:3px; border:1px solid black" />
 
