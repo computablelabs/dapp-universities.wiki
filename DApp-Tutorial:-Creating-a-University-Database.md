@@ -73,7 +73,7 @@ Select one of the three options. To start, let's select:
 
 ## University Founder (Apply) 
 
-You will see the following: 
+Click the first option on the `Home Page`. You will see the following: 
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.6.png" width="513" height="207" style="margin:3px; border:1px solid black" />
 
@@ -97,7 +97,7 @@ eth_getCode
 
 ## Student (View Listings) 
 
-Go back to the `Home` page. As a student, you would like to see all the universities listed. Perhaps you'd also like to see which are the top 5. You will see all the universities listed when you click `Student`: 
+Go back to the `Home Page`. As a student, you would like to see all the universities listed. Perhaps you'd also like to see which are the top 5. You will see all the universities listed when you click `Student`: 
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.11.png" width="600" height="277" style="margin:3px; border:1px solid black" />
 
@@ -109,7 +109,7 @@ You can toggle the `top 5` button to obtain a sorted list.
 
 ## Reviewer (View/Challenge Applications) 
 
-Go back to the home page. You would like to challenge a newly created university. Re-do the steps under University Founder, and now submit `UFRJ` as the university and `990` as the rank. Navigate back to `Home`, then to the `Reviewer` page. You should see that listing with a `Challenge` button, if you reached that page within the 30s challenge limit.  
+Go back to the home page. You would like to challenge a newly created university. Re-do the steps under University Founder, and now submit `UFRJ` as the university and `990` as the rank. Navigate back to the `Home Page`, then to the `Reviewer` page. You should see that listing with a `Challenge` button if you reached that page within the 30s challenge limit.  
 
 <img src="https://raw.githubusercontent.com/computablelabs/dapp-universities/master/docs/img/tutorial/tutorial.img.8.png" width="513" height="277" style="margin:3px; border:1px solid black" />
 
